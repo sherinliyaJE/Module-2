@@ -27,9 +27,21 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 ---
 
 ## 🧪 Program
-Add Code Here
+```
+import math
 
+rows = int(input("Enter the number of rows: "))
+
+for n in range(rows):
+    print(" " * (rows - n - 1), end="")
+    for k in range(n + 1):
+        value = math.comb(n, k)
+        print(value, end=" ")
+    print()
+```
 ## Sample Output
+<img width="913" height="350" alt="Screenshot 2026-12-20 200034" src="https://github.com/user-attachments/assets/a25f7345-dedd-4c7e-a86a-c6e46e763f24" />
+<img width="368" height="268" alt="Screenshot 2026-12-20 200040" src="https://github.com/user-attachments/assets/5824e1bd-88fb-4dbf-9835-4ce71544c6d1" />
 
 ## Result
-
+Thus, the Python program to generate **Pascal's Triangle** for a user-specified number of rows using binomial coefficients was executed successfully, and for **`5`** rows, the expected triangular output was obtained.
